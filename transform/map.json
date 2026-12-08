@@ -108,6 +108,11 @@
       "replace": "worktree 目录"
     },
     {
+      "find": ".cursor/rules/**",
+      "replace": "项目级 rules 目录",
+      "note": "no-prose 列举审计范围时点名 Cursor 的 rules 目录;skills 已由既有条目改写,这里补 rules"
+    },
+    {
       "find": "agent-transcripts",
       "replace": "session-transcripts"
     },
