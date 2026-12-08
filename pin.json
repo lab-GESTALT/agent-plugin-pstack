@@ -1,8 +1,8 @@
 {
   "upstream": "https://github.com/cursor/plugins",
   "path": "pstack",
-  "commit": "43fc4fd50d73f4f32cca95cf8563a4c7b24b80c9",
-  "date": "2026-11-30",
-  "version": "0.15.50",
-  "pstackTree": "ee608fe32cc8c846e6d265c54f0e214afeff5bfa"
+  "commit": "ecaecf2a4bcdf75d2e0ebfcd3a20dcdbcb2320a8",
+  "date": "2026-12-07",
+  "version": "0.15.51",
+  "pstackTree": "defc4895e1ba72b7192d051a9560ee9d0c6ad363"
 }
